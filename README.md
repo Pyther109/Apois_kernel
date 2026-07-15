@@ -1,4 +1,4 @@
-# Apois OS
+# Apois Kernel
 
 A minimal, multi-architecture hobby kernel written from scratch in C and Assembly. It features a clean structural design that natively compiles for both Intel x86 and ARM64 platforms.
 
